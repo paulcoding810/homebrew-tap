@@ -1,8 +1,8 @@
 class Winjump < Formula
   desc "Jump to macOS apps and cycle their windows with a hotkey"
   homepage "https://github.com/paulcoding810/win-jump"
-  url "https://github.com/paulcoding810/win-jump/releases/download/v0.2.0/winjump-0.2.0-macos.tar.gz"
-  sha256 "d8d7194fc71b8124e97d2cff148e008d2dd8da7836a0baff577378e5b802b303"
+  url "https://github.com/paulcoding810/win-jump/releases/download/v0.2.1/winjump-0.2.1-macos.tar.gz"
+  sha256 "298824722034239acf4f165915afda3d3e6728d320c220898f768a5be443f6fc"
   license "MIT"
 
   depends_on :macos
@@ -13,11 +13,11 @@ class Winjump < Formula
 
   def caveats
     <<~EOS
-      Start the daemon at login:
-        winjump install && winjump start
+      Start WinJump now and at login:
+        winjump start
 
-      After 'brew upgrade winjump', restart it:
-        winjump stop && winjump start
+      After 'brew upgrade winjump', run:
+        winjump restart
       Window cycling needs Accessibility; re-grant it after upgrades with
         winjump trust
     EOS
