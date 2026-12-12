@@ -1,9 +1,9 @@
 cask "postguy" do
   arch arm: "aarch64", intel: "x64"
 
-  version "0.2.0"
-  sha256 arm:   "a876ad8f50060540a6916b98e9f8d0436b2c7152f9b33471841a41a541bec8f9",
-         intel: "d740ed5ddf1bbe1999df70078dd1a8d9209cd0612e6de0212f54ae682d16c8ac"
+  version "0.3.0"
+  sha256 arm:   "23d43068f705c91535edfea0eda3398339fcba2679605d275bbe5d127a487393",
+         intel: "cc3f3c9251fe43cdb13eacd8eb87ec2ca9482f42c5be01672c63b79642c9f888"
 
   url "https://github.com/paulcoding810/postguy/releases/download/v#{version}/Postguy_#{version}_#{arch}.dmg"
   name "Postguy"
