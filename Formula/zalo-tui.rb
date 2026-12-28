@@ -1,8 +1,8 @@
 class ZaloTui < Formula
   desc "Terminal client for Zalo personal accounts"
   homepage "https://github.com/paulcoding810/zalo-tui"
-  url "https://registry.npmjs.org/zalo-tui/-/zalo-tui-0.6.0.tgz"
-  sha256 "90d009cb5a91818cfbbce689c70343d6769035d0900fb90f58150a325414091c"
+  url "https://registry.npmjs.org/zalo-tui/-/zalo-tui-0.6.1.tgz"
+  sha256 "01f989337ed80dd8e753cdf158603320f4ac439a31e961b82dfe5fd9b7dd12af"
   license "MIT"
 
   depends_on "node"
